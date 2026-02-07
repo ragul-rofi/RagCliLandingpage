@@ -4,7 +4,7 @@ import { TerminalMockup } from './TerminalMockup';
 import { Download, LayoutList } from 'lucide-react';
 
 // Update this URL with your S3 bucket link
-const DOWNLOAD_URL = 'YOUR_S3_BUCKET_URL/RagulCMD.exe';
+const DOWNLOAD_URL = 'https://rag-cli.s3.ap-south-1.amazonaws.com/Rag-CLI-Setup.exe';
 
 export const Hero: React.FC = () => {
   return (
